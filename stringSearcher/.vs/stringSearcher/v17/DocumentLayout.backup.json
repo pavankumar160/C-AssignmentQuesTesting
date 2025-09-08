@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F9B5D4-A8FF-48D3-B331-A0680745EB37}|..\\stringSearchTest\\stringSearchTest.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\stringsearchtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearch.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\stringsearcher\\stringsearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearch.csproj|solutionrelative:stringsearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearcher.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\stringsearcher\\userinput_controlaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearcher.csproj|solutionrelative:userinput_controlaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearcher.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\stringsearcher\\stringvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC01AF2-B628-4274-8437-C582136D8191}|stringSearcher.csproj|solutionrelative:stringvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearchTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\stringSearchTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearchTest\\UnitTest1.cs",
+              "RelativeToolTip": "..\\stringSearchTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:18:13.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "stringSearcher.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\stringSearcher.cs",
+              "RelativeDocumentMoniker": "stringSearcher.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\stringSearcher.cs",
+              "RelativeToolTip": "stringSearcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:14:34.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "userInput_ControlAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\userInput_ControlAccess.cs",
+              "RelativeDocumentMoniker": "userInput_ControlAccess.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\userInput_ControlAccess.cs",
+              "RelativeToolTip": "userInput_ControlAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:13:22.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "stringValidation.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\stringValidation.cs",
+              "RelativeDocumentMoniker": "stringValidation.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\stringSearcher\\stringValidation.cs",
+              "RelativeToolTip": "stringValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:11:01.571Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

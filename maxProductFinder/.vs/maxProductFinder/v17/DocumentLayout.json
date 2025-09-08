@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA36C13E-F4FB-4F77-87A0-524791F73141}|..\\maxProductFinderTest\\maxProductFinderTest.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\maxproductfindertest\\unittesting\\maxproductfindertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA36C13E-F4FB-4F77-87A0-524791F73141}|..\\maxProductFinderTest\\maxProductFinderTest.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\maxproductfindertest\\maxproductfindertest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE9713D6-7D38-4D78-A401-FFCB4CAE073D}|maxProductFinder.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\maxproductfinder\\sourcecode\\productcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE9713D6-7D38-4D78-A401-FFCB4CAE073D}|maxProductFinder.csproj|solutionrelative:sourcecode\\productcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE9713D6-7D38-4D78-A401-FFCB4CAE073D}|maxProductFinder.csproj|c:\\users\\pavan madapu\\desktop\\c#-practice\\maxproductfinder\\sourcecode\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE9713D6-7D38-4D78-A401-FFCB4CAE073D}|maxProductFinder.csproj|solutionrelative:sourcecode\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "maxProductFinderTest.csproj",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinderTest\\maxProductFinderTest.csproj",
+              "RelativeDocumentMoniker": "..\\maxProductFinderTest\\maxProductFinderTest.csproj",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinderTest\\maxProductFinderTest.csproj",
+              "RelativeToolTip": "..\\maxProductFinderTest\\maxProductFinderTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T17:03:10.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "maxProductFinderTests.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinderTest\\unitTesting\\maxProductFinderTests.cs",
+              "RelativeDocumentMoniker": "..\\maxProductFinderTest\\unitTesting\\maxProductFinderTests.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinderTest\\unitTesting\\maxProductFinderTests.cs",
+              "RelativeToolTip": "..\\maxProductFinderTest\\unitTesting\\maxProductFinderTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:45:12.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinder\\SourceCode\\ProductCalculator.cs",
+              "RelativeDocumentMoniker": "SourceCode\\ProductCalculator.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinder\\SourceCode\\ProductCalculator.cs",
+              "RelativeToolTip": "SourceCode\\ProductCalculator.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T12:45:51.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "userData.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinder\\SourceCode\\userData.cs",
+              "RelativeDocumentMoniker": "SourceCode\\userData.cs",
+              "ToolTip": "C:\\Users\\Pavan Madapu\\Desktop\\C#-Practice\\maxProductFinder\\SourceCode\\userData.cs",
+              "RelativeToolTip": "SourceCode\\userData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T12:46:41.893Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
